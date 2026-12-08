@@ -82,6 +82,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Algolia Startup Program](https://www.algolia.com/industries/startups) | Algolia | $10,000 in credits for 12 months (under 7 years old, raised under $15M, new customers only) |
 | [AssemblyAI Startup Program](https://www.assemblyai.com/contact/startup-program) | AssemblyAI | 12 months free credits for voice/speech AI |
 | [AWS Activate](https://aws.amazon.com/startups/credits) | AWS | Up to $5,000 in Founders credits; up to $200,000 in Portfolio credits (Activate Provider Org ID required) |
+| [Callin.io for Startups (Startup Grant)](https://callin.io/startup-grant) | Callin.io | $3,000 in usage credit for 3 months (€3,000 for EU startups), ~18,750 AI call minutes (under 25 employees; bootstrapped, incubator/accelerator, or up to Series A; working product and live site; one grant per company; existing paying customers excluded) |
 | [Cartesia Startups Grant](https://www.cartesia.ai/startups) | Cartesia | 12 months of Scale, 8 million Sonic/Ink credits per month, plus $299/month in Managed Agents credits (any stage; logo use and social posts may be required) |
 | [CircleCI for Startups](https://circleci.com/startup-program/) | CircleCI | Up to $20,000 in compute credits |
 | [Clerk for Startups](https://clerk.com/startups) | Clerk | Clerk Pro at a discount for early-stage startups |
