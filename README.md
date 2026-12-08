@@ -119,6 +119,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Retool for Startups](https://retool.com/startups) | Retool | Free Retool access for early-stage startups |
 | [Runpod Startup Program](https://www.runpod.io/startup-program) | Runpod | Starter $1,000 (raised under $1M); Venture $5,000 for a16z, Neo, or South Park Commons portfolio (raised under $5M); credits valid 1 year (company email and a real GPU workload; existing customers not eligible for free tiers) |
 | [Sail for Startups](https://www.sailresearch.com/startups) | Sail Research | Up to $10,000 in credits for AI inference and Sailboxes, plus direct Slack support (bootstrapped and funded startups eligible; application-based) |
+| [secuveri Startup Program](https://secuveri.com/startups) | secuveri | Up to CHF 5,000 in identity and age verification credits for 12 months, then 50% off in year two (founded in the last five years, raised under CHF 5M) |
 | [Sentry for Startups](https://sentry.io/for/startups/) | Sentry | Up to $5,000 in credits and priority support |
 | [Speechmatics Startup Program](https://www.speechmatics.com/startup-program) | Speechmatics | Up to $50,000 in usage credits (raised under $10M; MVP or launch in 1–2 months) |
 | [Stripe Atlas](https://stripe.com/atlas) | Stripe | Company formation and partner perks |
