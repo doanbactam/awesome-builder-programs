@@ -120,6 +120,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Runpod Startup Program](https://www.runpod.io/startup-program) | Runpod | Starter $1,000 (raised under $1M); Venture $5,000 for a16z, Neo, or South Park Commons portfolio (raised under $5M); credits valid 1 year (company email and a real GPU workload; existing customers not eligible for free tiers) |
 | [Sail for Startups](https://www.sailresearch.com/startups) | Sail Research | Up to $10,000 in credits for AI inference and Sailboxes, plus direct Slack support (bootstrapped and funded startups eligible; application-based) |
 | [Sentry for Startups](https://sentry.io/for/startups/) | Sentry | Up to $5,000 in credits and priority support |
+| [specgit for startups](https://specgit.com/startups) | specgit | 100% off specgit Pro in Year 1 and 50% off in Year 2: up to 100 seats ($14,400 value) via partners or 50 seats ($7,200 value) direct (under 5 years old, raised under $5M, new paying startups) |
 | [Speechmatics Startup Program](https://www.speechmatics.com/startup-program) | Speechmatics | Up to $50,000 in usage credits (raised under $10M; MVP or launch in 1–2 months) |
 | [Stripe Atlas](https://stripe.com/atlas) | Stripe | Company formation and partner perks |
 | [Temporal Cloud for Startups](https://temporal.io/startup) | Temporal | $6,000 Temporal Cloud credits (funded startups, $30M or less raised) |
