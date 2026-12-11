@@ -135,6 +135,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | Program | Provider | Benefit |
 |---|---|---|
 | [Hugging Face Startups](https://huggingface.co/startups) | Hugging Face | AI infrastructure support |
+| [Logits Startup Program](https://logits.com/startups) | Logits | $5,000 to $100,000 in inference credits, plus engineering help on a custom model |
 | [OpenAI Startup Program](https://openai.com/startups) | OpenAI | API credits |
 | [OpenRouter for Startups](https://openrouter.ai/startup-program) | OpenRouter | Up to $5,000 in inference credits, 0% fees for a year (pre-Series B) |
 | [Runware Grant Program](https://runware.ai/grant-program) | Runware | Up to $30,000 in API credits for 12 months |
