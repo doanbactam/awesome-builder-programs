@@ -87,6 +87,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Clerk for Startups](https://clerk.com/startups) | Clerk | Clerk Pro at a discount for early-stage startups |
 | [Cloudflare for Startups](https://www.cloudflare.com/forstartups/) | Cloudflare | Up to $350,000 in Cloudflare credits |
 | [Convex for Startups](https://www.convex.dev/startups) | Convex | Up to 1 year of Professional free, no seat fees, and 30% off usage up to $30,000 (Series A or earlier, under 20 employees, under 3 years old, raised under $3M, live site or MVP) |
+| [Creditable Builder Program](https://creditable.vc/apply) | Creditable | Funded $200/month AI plan and eligibility-based startup credits for selected builders worldwide. Proposed 7% equity under a separate agreement. |
 | [Databricks Startup Program](https://www.databricks.com/product/startups) | Databricks | Up to $200k in credits across Databricks and Neon |
 | [Datadog for Startups](https://www.datadoghq.com/partner/datadog-for-startups/) | Datadog | A year of free Datadog Pro |
 | [Daytona](https://www.daytona.io/startups) | Daytona | Up to $100k in Daytona credits |
