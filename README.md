@@ -60,6 +60,7 @@ Program availability and benefits can change. Verify the provider page before ap
 
 | Program | Provider | Benefit |
 |---|---|---|
+| [12happy for Open Source](https://www.12hpy.com/open-source) | 12happy | Uptime monitoring Pro plan at no cost for 12 months, renewed yearly while the project is active: 20 monitors checked as often as every 60 seconds, 3 status pages on your own domain (OSI/FSF license, commit in the last 90 days) |
 | [Atlas Cloud for Open Source](https://www.atlascloud.ai/oss-program) | Atlas Cloud | Up to $1,500/mo AI credits (400+ models) for active OSS maintainers |
 | [Capy AI OSS](https://capy.ai/open-source) | Capy AI | Full platform access for open-source projects |
 | [Catalyst](https://opencoreventures.com/catalyst/) | Open Core Ventures | $10,000 sponsorship + 3-month program for eligible OSS authors and maintainers |
