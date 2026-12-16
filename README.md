@@ -64,6 +64,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Capy AI OSS](https://capy.ai/open-source) | Capy AI | Full platform access for open-source projects |
 | [Catalyst](https://opencoreventures.com/catalyst/) | Open Core Ventures | $10,000 sponsorship + 3-month program for eligible OSS authors and maintainers |
 | [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) | Anthropic | 6 months of Claude Max |
+| [Featureflip Pro for Open Source](https://featureflip.io/open-source/) | Featureflip | Pro plan ($99/mo) free with no end date for maintained projects under an OSI-approved license |
 | [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | GitHub | $10,000 project funding, $10,000 Azure credits, Copilot Pro, and a 3-week security program |
 | [Honeycomb for Builders](https://www.honeycomb.io/honeycomb-for-builders) | Honeycomb | Free long-term Pro Bronze (Pro500) for open-source, nonprofit, and academic projects; early-stage startups get Pro Silver (Pro750) at 50% off for 1 year; Pro Gold free for 1 year for recognized accelerator participants using OpenTelemetry |
 | [Kilo Open Source Sponsorship](https://kilo.ai/oss) | Kilo | Enterprise seats and code reviews; select projects get up to $200/mo credits (OSS license, public repo; application-based) |
