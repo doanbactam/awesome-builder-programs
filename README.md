@@ -129,6 +129,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Vercel Startups](https://vercel.com/startups) | Vercel | Hosting credits |
 | [Y Combinator](https://www.ycombinator.com/apply) | Y Combinator | Selective accelerator with funding and partner credits |
 | [ZAI Startups](https://startup.z.ai/) | Z.AI | Free API credits for Z.AI models |
+| [ReMynd](https://remyndai.com) | Desktop app giving your computer local photographic memory for you and your AI agents; ReMynd Teams gives teams weekly reports on replaceable busywork and workflows. | - |
 
 ---
 
