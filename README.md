@@ -49,6 +49,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) | Microsoft | Azure credits and dev tools |
 | [MLH Fellowship](https://fellowship.mlh.com/) | Major League Hacking | 12-week remote fellowship with stipend |
 | [Outreachy](https://www.outreachy.org/) | Software Freedom Conservancy | Paid remote OSS internship (~$7,000 stipend) |
+| [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) | Fondation Simafri | Free VPS Pro 1 (1 vCPU, 2 GB memory, 20 GB NVMe) with Full-Stack Assistance for 10 months (students whose school partners with Fondation Simafri; the school confirms their enrollment; the number of places is limited and the offer is subject to available stock) |
 | [TinyFish for Students](https://www.tinyfish.ai/students) | TinyFish | $35 wallet credits for eligible students; gift cards for approved builds |
 | [v0 for Students](https://v0.app/students) | Vercel | 1 year of free v0 Premium (limited partner universities) |
 | [YC AI Student Starter Pack](https://deals.ycombinator.com/students) | Y Combinator | Credits and tools (~$25k value; requires attending a YC student event) |
