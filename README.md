@@ -127,6 +127,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Temporal Cloud for Startups](https://temporal.io/startup) | Temporal | $6,000 Temporal Cloud credits (funded startups, $30M or less raised) |
 | [TinyFish for Startups](https://www.tinyfish.ai/startups) | TinyFish | Up to $12,000 estimated value; tier-based credits and API benefits (eligibility applies) |
 | [Vercel Startups](https://vercel.com/startups) | Vercel | Hosting credits |
+| [VERNOT Cloud for Startups](https://cipherandrow.com/startups) | Cipher & Row | Up to $23,940 in free receipts for 12 months (under 5 years old, raised $15M or less, 50 people or fewer) |
 | [Y Combinator](https://www.ycombinator.com/apply) | Y Combinator | Selective accelerator with funding and partner credits |
 | [ZAI Startups](https://startup.z.ai/) | Z.AI | Free API credits for Z.AI models |
 
