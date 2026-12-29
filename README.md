@@ -37,6 +37,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [ElevenLabs for Students](https://elevenlabs.io/students) | ElevenLabs | Expanded free plans; 1 year of ElevenReader Ultra with .edu (or equivalent) email |
 | [Figma for Education](https://www.figma.com/education/) | Figma | Free design tools for students |
 | [Firecrawl Student Program](https://www.firecrawl.dev/student-program) | Firecrawl | 10,000 free credits (academic email; coupon STUDENTEDU) |
+| [Geekflare API for Students](https://geekflare.com/students/) | Geekflare | 20,000 web scraping, search and screenshot API credits, valid 1 year (university email or GitHub Student Pack) |
 | [GitHub Student Developer Pack](https://education.github.com/pack) | GitHub | Developer tools bundle (~$10k value) |
 | [GitLab for Education](https://about.gitlab.com/solutions/education/) | GitLab | Free GitLab Ultimate for education |
 | [Glasp Student](https://glasp.co/students) | Glasp | Free student plan for 12 months, renewable while enrolled (university email required) |
@@ -64,6 +65,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Capy AI OSS](https://capy.ai/open-source) | Capy AI | Full platform access for open-source projects |
 | [Catalyst](https://opencoreventures.com/catalyst/) | Open Core Ventures | $10,000 sponsorship + 3-month program for eligible OSS authors and maintainers |
 | [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) | Anthropic | 6 months of Claude Max |
+| [Geekflare Open Source Credits](https://geekflare.com/open-source-credits/) | Geekflare | 50,000 web scraping, search and screenshot API credits, valid 1 year (projects with 250+ GitHub or GitLab stars) |
 | [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund) | GitHub | $10,000 project funding, $10,000 Azure credits, Copilot Pro, and a 3-week security program |
 | [Honeycomb for Builders](https://www.honeycomb.io/honeycomb-for-builders) | Honeycomb | Free long-term Pro Bronze (Pro500) for open-source, nonprofit, and academic projects; early-stage startups get Pro Silver (Pro750) at 50% off for 1 year; Pro Gold free for 1 year for recognized accelerator participants using OpenTelemetry |
 | [Kilo Open Source Sponsorship](https://kilo.ai/oss) | Kilo | Enterprise seats and code reviews; select projects get up to $200/mo credits (OSS license, public repo; application-based) |
@@ -98,6 +100,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [ElevenLabs Startup Grants](https://elevenlabs.io/startup-grants) | ElevenLabs | 33 million characters over 12 months (more than $5,500; under 25 employees, business email, and a monetization plan; not agencies, consulting firms, or SMBs; no products for ages 18 or under; one application per company) |
 | [fal for Startups](https://fal.ai/startups) | fal | Starts at $1,000 in credits, rising to $2,500 and $5,000 as monthly spend grows (Europe and Asia only; generative media must be core; real users, traction, revenue, or institutional investors) |
 | [Fly.io for Startups](https://fly.io/startups/) | Fly.io | Up to $15,000 in credits and a shared Slack channel (Seed or Series A, VC- or accelerator-backed) |
+| [Geekflare for Startups](https://geekflare.com/startups/) | Geekflare | One month of extra API credits on any annual plan, valid 1 year |
 | [Google Cloud AI Startup Program](https://cloud.google.com/startup/ai) | Google | AI startup credits (up to $350k) |
 | [Google Cloud Startup Program](https://cloud.google.com/startup) | Google | Cloud credits and support |
 | [Kiro for Startups](https://kiro.dev/startups/) | Kiro (AWS) | Up to 1 year of Kiro Pro+ credits (early stage to Series A; not stackable with active AWS Activate) |
@@ -153,6 +156,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Claude Campus Ambassadors](https://claude.com/programs/campus) | Anthropic | Campus club lead; USD 3,600 stipend (18+) |
 | [Claude Community Ambassadors](https://claude.com/community/ambassadors) | Anthropic | API credits, event support |
 | [Devin Ambassadors](https://devin.ai/community) | Cognition (Devin) | Community benefits |
+| [Geekflare Ambassadors](https://geekflare.com/ambassadors/) | Geekflare | 50,000 API credits every 30 days while active (90-day pilot), early access |
 | [Kimi Ambassadors](https://www.kimi.ai/lp/kimi-ambassador) | Kimi | Credits and early access |
 | [Mistral AI Ambassadors](https://docs.mistral.ai/community/ambassadors) | Mistral | Studio API credits, early access |
 | [Qoder Ambassador Program](https://ambassador-program-6pmlhfuf2fg.qoder.website/?lang=en) | Qoder | 1 year free Qoder Credits (Ultra equivalent), early access, event support |
