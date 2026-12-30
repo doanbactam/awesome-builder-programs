@@ -79,7 +79,7 @@ Program availability and benefits can change. Verify the provider page before ap
 
 | Program | Provider | Benefit |
 |---|---|---|
-| [Agent37 Credits Program](https://www.agent37.com/credits) | Agent37 | $1,000 in free sandbox credits and up to $10,000 in 1:1 top-up match (startups in accelerators such as YC and Techstars) |
+| [Agent37 Credits Program](https://www.agent37.com/credits) | Agent37 | $1,000 in free sandbox credits and up to $10,000 in 1:1 top-up match for startups in accelerators such as YC and Techstars; up to $2,500 in top-up match for other companies |
 | [Algolia Startup Program](https://www.algolia.com/industries/startups) | Algolia | $10,000 in credits for 12 months (under 7 years old, raised under $15M, new customers only) |
 | [AssemblyAI Startup Program](https://www.assemblyai.com/contact/startup-program) | AssemblyAI | 12 months free credits for voice/speech AI |
 | [AWS Activate](https://aws.amazon.com/startups/credits) | AWS | Up to $5,000 in Founders credits; up to $200,000 in Portfolio credits (Activate Provider Org ID required) |
