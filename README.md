@@ -37,6 +37,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [ElevenLabs for Students](https://elevenlabs.io/students) | ElevenLabs | Expanded free plans; 1 year of ElevenReader Ultra with .edu (or equivalent) email |
 | [Figma for Education](https://www.figma.com/education/) | Figma | Free design tools for students |
 | [Firecrawl Student Program](https://www.firecrawl.dev/student-program) | Firecrawl | 10,000 free credits (academic email; coupon STUDENTEDU) |
+| [Frontier for Students & Researchers](https://frontierresearch.co/pro?utm_source=awesome-builder-programs&utm_medium=partner&utm_campaign=jan2027-partner-unlock) | Frontier | Free unlimited paper FWCI, h-index, and BibTeX checks plus 50% off Frontier Pro ($19/mo to $9.50/mo, $190/yr to $95/yr) and Citation Evidence Reports ($49 to $24.50) with code `ACADEMIC50` |
 | [GitHub Student Developer Pack](https://education.github.com/pack) | GitHub | Developer tools bundle (~$10k value) |
 | [GitLab for Education](https://about.gitlab.com/solutions/education/) | GitLab | Free GitLab Ultimate for education |
 | [Glasp Student](https://glasp.co/students) | Glasp | Free student plan for 12 months, renewable while enrolled (university email required) |
