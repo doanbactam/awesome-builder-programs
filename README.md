@@ -98,6 +98,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [ElevenLabs Startup Grants](https://elevenlabs.io/startup-grants) | ElevenLabs | 33 million characters over 12 months (more than $5,500; under 25 employees, business email, and a monetization plan; not agencies, consulting firms, or SMBs; no products for ages 18 or under; one application per company) |
 | [fal for Startups](https://fal.ai/startups) | fal | Starts at $1,000 in credits, rising to $2,500 and $5,000 as monthly spend grows (Europe and Asia only; generative media must be core; real users, traction, revenue, or institutional investors) |
 | [Fly.io for Startups](https://fly.io/startups/) | Fly.io | Up to $15,000 in credits and a shared Slack channel (Seed or Series A, VC- or accelerator-backed) |
+| [Founden for Startups](https://founden.ai/startups) | Founden | $0/month Pay when you earn plan (10% of revenue, $0 while pre-revenue, 500 starter cloud credits once) plus 20% off Max or Team for 12 months through partner startup programs |
 | [Google Cloud AI Startup Program](https://cloud.google.com/startup/ai) | Google | AI startup credits (up to $350k) |
 | [Google Cloud Startup Program](https://cloud.google.com/startup) | Google | Cloud credits and support |
 | [Kiro for Startups](https://kiro.dev/startups/) | Kiro (AWS) | Up to 1 year of Kiro Pro+ credits (early stage to Series A; not stackable with active AWS Activate) |
