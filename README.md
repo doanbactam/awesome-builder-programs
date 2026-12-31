@@ -98,7 +98,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [E2B for Startups](https://e2b.dev/startups) | E2B | One-time $20,000 in credits and the Pro tier (raised under $5M, under 3 years old, first-time E2B user; limited capacity) |
 | [ElevenLabs Startup Grants](https://elevenlabs.io/startup-grants) | ElevenLabs | 33 million characters over 12 months (more than $5,500; under 25 employees, business email, and a monetization plan; not agencies, consulting firms, or SMBs; no products for ages 18 or under; one application per company) |
 | [fal for Startups](https://fal.ai/startups) | fal | Starts at $1,000 in credits, rising to $2,500 and $5,000 as monthly spend grows (Europe and Asia only; generative media must be core; real users, traction, revenue, or institutional investors) |
-| [Fly.io for Startups](https://fly.io/startups/) | Fly.io | Up to $15,000 in credits and a shared Slack channel (Seed or Series A, VC- or accelerator-backed) |
+| [Fly.io for Startups](https://fly.io/startups/) | Fly.io | Up to $1,000 in credits for registered bootstrapped companies, $25,000 if VC- or accelerator-backed (pre-seed to Series A), $100,000 with a qualifying top-tier VC or accelerator |
 | [Google Cloud AI Startup Program](https://cloud.google.com/startup/ai) | Google | AI startup credits (up to $350k) |
 | [Google Cloud Startup Program](https://cloud.google.com/startup) | Google | Cloud credits and support |
 | [Kiro for Startups](https://kiro.dev/startups/) | Kiro (AWS) | Up to 1 year of Kiro Pro+ credits (early stage to Series A; not stackable with active AWS Activate) |
