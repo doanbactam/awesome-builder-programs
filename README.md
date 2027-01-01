@@ -88,6 +88,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [CircleCI for Startups](https://circleci.com/startup-program/) | CircleCI | Up to $20,000 in compute credits |
 | [Clerk for Startups](https://clerk.com/startups) | Clerk | Clerk Pro at a discount for early-stage startups |
 | [Cloudflare for Startups](https://www.cloudflare.com/forstartups/) | Cloudflare | Up to $350,000 in Cloudflare credits |
+| [ChronoVM Founding Swarm Partners](https://chronovm.com/partners) | ChronoVM | 6 months of Pro tier free plus $500 in bare-metal KVM microVM & Blackwell GPU credits for builders, open-source teams, and startups running parallel AI agent swarms |
 | [Convex for Startups](https://www.convex.dev/startups) | Convex | Up to 1 year of Professional free, no seat fees, and 30% off usage up to $30,000 (Series A or earlier, under 20 employees, under 3 years old, raised under $3M, live site or MVP) |
 | [Databricks Startup Program](https://www.databricks.com/product/startups) | Databricks | Up to $200k in credits across Databricks and Neon |
 | [Datadog for Startups](https://www.datadoghq.com/partner/datadog-for-startups/) | Datadog | A year of free Datadog Pro |
