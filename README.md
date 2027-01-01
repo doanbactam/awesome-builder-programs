@@ -49,6 +49,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Manus Campus for Students](https://manus.im/edu) | Manus | Campus access; 1,000-credit referral reward per invited student |
 | [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) | Microsoft | Azure credits and dev tools |
 | [MLH Fellowship](https://fellowship.mlh.com/) | Major League Hacking | 12-week remote fellowship with stipend |
+| [Omi Plus for Students](https://builditomi.com/students) | BuildItOmi | 6 months free of four AI products, including an AI engineer for the terminal (school, college or university email; no card, no renewal) |
 | [Outreachy](https://www.outreachy.org/) | Software Freedom Conservancy | Paid remote OSS internship (~$7,000 stipend) |
 | [TinyFish for Students](https://www.tinyfish.ai/students) | TinyFish | $35 wallet credits for eligible students; gift cards for approved builds |
 | [v0 for Students](https://v0.app/students) | Vercel | 1 year of free v0 Premium (limited partner universities) |
