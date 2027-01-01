@@ -72,6 +72,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Mintlify OSS Program](https://www.mintlify.com/oss-program) | Mintlify | Mintlify Pro free for non-commercial OSS (recognized license; not VC-backed or company-owned) |
 | [Ona for Open Source](https://ona.com/stories/ona-for-open-source) | Ona | Up to $200/mo AI credits for OSS maintainers and contributors |
 | [OpenAI Codex for Open Source](https://developers.openai.com/community/codex-for-oss) | OpenAI | 6 months of ChatGPT Pro with Codex, plus API credits |
+| [Simafri VPS for Open Source](https://www.simafri.com/en/free-vps-for-open-source-projects/) | Fondation Simafri | Free managed VPS sized by GitHub stars (from 0.5 vCPU, 512 MB memory and 5 GB storage to 2 vCPU, 4 GB and 30 GB), for as long as the project stays active; requires 200+ GitHub stars, a recognized open source license, no commercial offer on the server, and a short paragraph in the README and on the project's site saying that Simafri hosts it |
 | [Snyk for Open Source](https://snyk.io/open-source) | Snyk | Full Snyk platform free for qualifying OSS maintainers |
 
 ---
