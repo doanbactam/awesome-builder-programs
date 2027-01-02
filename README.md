@@ -73,6 +73,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Ona for Open Source](https://ona.com/stories/ona-for-open-source) | Ona | Up to $200/mo AI credits for OSS maintainers and contributors |
 | [OpenAI Codex for Open Source](https://developers.openai.com/community/codex-for-oss) | OpenAI | 6 months of ChatGPT Pro with Codex, plus API credits |
 | [Snyk for Open Source](https://snyk.io/open-source) | Snyk | Full Snyk platform free for qualifying OSS maintainers |
+| [SparrowCodes for Open Source](https://sparrowcodes.com/programs) | SparrowCodes | Developer plan free for 12 months for the terminal and VS Code coding agent (public repo, not a fork, 25+ stars, commit in the last 6 months) |
 
 ---
 
@@ -123,6 +124,7 @@ Program availability and benefits can change. Verify the provider page before ap
 | [Sail for Startups](https://www.sailresearch.com/startups) | Sail Research | Up to $10,000 in credits for AI inference and Sailboxes, plus direct Slack support (bootstrapped and funded startups eligible; application-based) |
 | [secuveri Startup Program](https://secuveri.com/startups) | secuveri | Up to CHF 5,000 in identity and age verification credits for 12 months, then 50% off in year two (founded in the last five years, raised under CHF 5M) |
 | [Sentry for Startups](https://sentry.io/for/startups/) | Sentry | Up to $5,000 in credits and priority support |
+| [SparrowCodes for Startups](https://sparrowcodes.com/startups) | SparrowCodes | Developer plan free for 6 months plus $25 in API credits (up to 5 years old, website and email on your own domain, no investors needed; first 20 startups) |
 | [specgit for startups](https://specgit.com/startups) | specgit | 100% off specgit Pro in Year 1 and 50% off in Year 2: up to 100 seats ($14,400 value) via partners or 50 seats ($7,200 value) direct (under 5 years old, raised under $5M, new paying startups) |
 | [Speechmatics Startup Program](https://www.speechmatics.com/startup-program) | Speechmatics | Up to $50,000 in usage credits (raised under $10M; MVP or launch in 1–2 months) |
 | [Stripe Atlas](https://stripe.com/atlas) | Stripe | Company formation and partner perks |
